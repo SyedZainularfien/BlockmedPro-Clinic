@@ -50,7 +50,7 @@
     "date-fns": "4.1.0",
     "formik": "2.4.6",
     "framer-motion": "12.23.0",
-    "next": "15.2.3",
+    "next": "15.2.8",
     "postcss": "8.5.3",
     "react": "19.0.0",
     "react-apexcharts": "1.7.0",
